@@ -1,0 +1,15 @@
+# name = input("Enter the name: ")
+# age = int(input("Enter the age: "))
+
+# if age < 100:
+#     print(f"Hi {name}, you will turn 100 in {100 - age} years")
+# else:
+#     print(f"Hi {name}, you turned 100 {age - 100} years ago")
+
+
+# show the year
+name1 = input("Enter the name: ")
+age1 = int(input("Enter the age: "))
+
+year_100 =(2026 - age1) + 100
+print(f"{name1} will turn 100 in {year_100}")
